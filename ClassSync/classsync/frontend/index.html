@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ClassSync</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>ClassSync</h1>
+
+<!-- User Selector -->
+<div style="text-align:center; margin-bottom:20px;">
+    <label>Select User: </label>
+    <select id="userSelect" onchange="changeUser()">
+        <option value="1">User 1 (Admin)</option>
+        <option value="2">User 2 (Viewer)</option>
+    </select>
+</div>
+
+<div class="container">
+
+    <!-- Events -->
+    <div class="events">
+        <h2>All Events</h2>
+        <div id="calendar"></div>
+    </div>
+
+    <!-- Add Event -->
+    <div class="form">
+        <h2>Add Event</h2>
+        <input id="title" placeholder="Event title">
+        <input id="date" type="date">
+        <button onclick="addEvent()">Add Event</button>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
