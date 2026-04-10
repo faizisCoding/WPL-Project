@@ -1,0 +1,138 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    color: #1e293b;
+    padding: 40px;
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    color: #1e3a8a;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Panels */
+.events, .form {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease;
+}
+
+.events:hover, .form:hover {
+    transform: translateY(-3px);
+}
+
+/* Section titles */
+h2 {
+    margin-bottom: 15px;
+    color: #0f172a;
+}
+
+/* Event card */
+.event {
+    background: #f9fafb;
+    border-left: 6px solid #6366f1;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    transition: all 0.2s ease;
+}
+
+.event:hover {
+    background: #eef2ff;
+    transform: scale(1.02);
+}
+
+/* Event text */
+.event strong {
+    font-size: 1.1rem;
+    color: #1e293b;
+}
+
+.event small {
+    color: #64748b;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5f5;
+    outline: none;
+    transition: border 0.2s;
+}
+
+input:focus {
+    border-color: #6366f1;
+}
+
+/* Buttons */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+/* Add button */
+button {
+    background: #6366f1;
+    color: white;
+    width: 100%;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+/* Action buttons (edit/delete) */
+.event button {
+    margin-top: 6px;
+    margin-right: 5px;
+    padding: 6px 10px;
+    font-size: 0.8rem;
+    width: auto;
+}
+
+/* Edit button */
+.event button:nth-child(1) {
+    background: #22c55e;
+}
+
+.event button:nth-child(1):hover {
+    background: #16a34a;
+}
+
+/* Delete button */
+.event button:nth-child(2) {
+    background: #ef4444;
+}
+
+.event button:nth-child(2):hover {
+    background: #dc2626;
+}
